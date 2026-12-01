@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Data Science Portfolio
+title: CUI YI
+description: Data Science Portfolio · University of Macau · reproducible analyses in Python
 ---
 
 ## About
