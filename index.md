@@ -64,6 +64,58 @@ description: Data science portfolio — reproducible analysis, careful evaluatio
   </div>
 </section>
 
+<section id="coursework">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <p class="eyebrow">Coursework</p>
+        <h2>Two shorter studies, the same standard.</h2>
+      </div>
+      <p>Smaller pieces from the same semester, kept to show range: a 50-year demographic time series and a 125-observation district panel. Both ship with the data, the licence note, and a limitation that names what the design cannot support.</p>
+    </div>
+    <div class="course-grid">
+      <article class="course-card reveal">
+        <figure class="course-visual">
+          <img src="images/hk_aging_simple.png" alt="Dual-axis line chart: Hong Kong 65+ share rising from 5.2 percent to 22.7 percent while the total fertility rate falls from 2.67 to 0.84, 1975 to 2024" width="1354" height="893" loading="lazy">
+        </figure>
+        <div class="course-body">
+          <span class="status"><i></i>Completed · Assignment 01</span>
+          <span class="project-index">02 / DEMOGRAPHIC TIME SERIES</span>
+          <h3>The graying of Hong Kong, 1975–2024</h3>
+          <p>How fast did Hong Kong actually age, and how does that trajectory relate to the collapse of fertility? Three World Bank indicators over 50 years, with the international ageing thresholds drawn as fixed lines rather than judged by eye.</p>
+          <div class="metric">
+            <strong>×4.3</strong>
+            <span>rise in the 65+ share, 5.2 % → 22.7 %, crossing “super-aged” in 2022</span>
+          </div>
+          <div class="tags">
+            <span class="tag">pandas</span><span class="tag">matplotlib</span><span class="tag">Time series</span>
+          </div>
+          <a class="project-link" href="https://github.com/orientxr1/assignment-01-hk-ageing" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        </div>
+      </article>
+      <article class="course-card reveal">
+        <figure class="course-visual">
+          <img src="images/seoul_aging_price.png" alt="Scatter of Seoul districts 2020-2024: as the aging ratio rises, median apartment price per square metre falls, Spearman rho -0.44 pooled and -0.67 after removing year effects" width="1260" height="899" loading="lazy">
+        </figure>
+        <div class="course-body">
+          <span class="status"><i></i>Completed · Assignment 02</span>
+          <span class="project-index">03 / DISTRICT PANEL</span>
+          <h3>Do demographics track Seoul apartment markets?</h3>
+          <p>125 district-years across Seoul's 25 districts, asking how population change, ageing, and youth migration line up with price per m² and transaction volume — reported through three views of the same correlation, with no p-values, because the districts repeat.</p>
+          <div class="metric">
+            <strong>−0.67</strong>
+            <span>ageing ratio vs price per m², once city-wide annual shocks are removed</span>
+          </div>
+          <div class="tags">
+            <span class="tag">pandas</span><span class="tag">seaborn</span><span class="tag">geopandas</span><span class="tag">SciPy</span>
+          </div>
+          <a class="project-link" href="https://github.com/orientxr1/assignment-02-seoul-housing" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section id="about">
   <div class="container about-grid">
     <div class="about-copy reveal">
